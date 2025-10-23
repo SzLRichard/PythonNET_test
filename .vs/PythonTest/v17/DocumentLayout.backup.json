@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PythonTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|d:\\pythontest\\pythontest\\py\\invoice_processor.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|solutionrelative:pythontest\\py\\invoice_processor.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|d:\\pythontest\\pythontest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|solutionrelative:pythontest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|d:\\pythontest\\pythontest\\pythonutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|solutionrelative:pythontest\\pythonutils.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|d:\\pythontest\\pythontest\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|solutionrelative:pythontest\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|d:\\pythontest\\pythontest\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11E24461-48A9-4338-89E8-29FBFAEFD3B4}|PythonTest\\PythonTest.csproj|solutionrelative:pythontest\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 139,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "invoice_processor.py",
+              "DocumentMoniker": "D:\\PythonTest\\PythonTest\\py\\invoice_processor.py",
+              "RelativeDocumentMoniker": "PythonTest\\py\\invoice_processor.py",
+              "ToolTip": "D:\\PythonTest\\PythonTest\\py\\invoice_processor.py",
+              "RelativeToolTip": "PythonTest\\py\\invoice_processor.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-23T10:04:17.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PythonUtils.cs",
+              "DocumentMoniker": "D:\\PythonTest\\PythonTest\\PythonUtils.cs",
+              "RelativeDocumentMoniker": "PythonTest\\PythonUtils.cs",
+              "ToolTip": "D:\\PythonTest\\PythonTest\\PythonUtils.cs",
+              "RelativeToolTip": "PythonTest\\PythonUtils.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T10:03:56.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\PythonTest\\PythonTest\\Invoice.cs",
+              "RelativeDocumentMoniker": "PythonTest\\Invoice.cs",
+              "ToolTip": "D:\\PythonTest\\PythonTest\\Invoice.cs",
+              "RelativeToolTip": "PythonTest\\Invoice.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T10:03:37.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".env",
+              "DocumentMoniker": "D:\\PythonTest\\PythonTest\\.env",
+              "RelativeDocumentMoniker": "PythonTest\\.env",
+              "ToolTip": "D:\\PythonTest\\PythonTest\\.env",
+              "RelativeToolTip": "PythonTest\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-23T10:03:16.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PythonTest\\PythonTest\\Program.cs",
+              "RelativeDocumentMoniker": "PythonTest\\Program.cs",
+              "ToolTip": "D:\\PythonTest\\PythonTest\\Program.cs",
+              "RelativeToolTip": "PythonTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T10:02:33.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
